@@ -1,10 +1,11 @@
 // 샬롬 찬양대 스마트 보드 - 서비스 워커
 // 앱 화면(껍데기)만 저장해 두고, 찬양/공지 데이터는 항상 Firebase에서 새로 받아옵니다.
 // index.html 등을 수정해서 다시 배포할 때는 아래 버전 숫자를 올려 주세요. (v1 -> v2)
-const CACHE = 'shalom-board-v3';
+const CACHE = 'shalom-board-v4';
 const APP_SHELL = [
   '/',
   '/index.html',
+  '/app.css',
   '/manifest.webmanifest',
   '/icon-192.png',
   '/icon-512.png',
